@@ -1,6 +1,6 @@
 import os, re, subprocess
 
-base_dir = r"C:\Users\я\Desktop\Quantum_Galileo_Phase_Dynamics"
+base_dir = os.path.dirname(os.path.abspath(__file__))
 md_path = os.path.join(base_dir, "Quantum_Galileo_Phase_Dynamics.md")
 html_path = os.path.join(base_dir, "Quantum_Galileo_Phase_Dynamics.html")
 pdf_path = os.path.join(base_dir, "Quantum_Galileo_Phase_Dynamics.pdf")
