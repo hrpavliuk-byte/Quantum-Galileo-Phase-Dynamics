@@ -1,0 +1,36 @@
+{
+  "title": "Gravitational Phase Evolution and Mesoscopic Decoherence Thresholds: Testing Unified Phase Dynamics against Atom Interferometry and Quantum Equivalence Principle Experiments",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Analytical derivations and reproducible numerical benchmarks confronting the Unified Phase Dynamics of Feynman Path Contours (UPD) against the single-atom Quantum Galileo atom-interferometry test of the Weak Equivalence Principle, deriving the exact gravitational cubic phase shift, establishing the preservation of atomic unitary coherence, and mapping the mesoscopic decoherence threshold for Experimentum Crucis 1.",
+  "creators": [
+    {
+      "name": "Pavliuk, Hryhorii",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0000-0899-3463"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "Unified Phase Dynamics",
+    "Quantum Equivalence Principle",
+    "Atom Interferometry",
+    "Gravitational Decoherence",
+    "Feynman Path Contours",
+    "Cryogenic Cavity Optomechanics",
+    "Experimentum Crucis 1"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24747001",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24339964",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

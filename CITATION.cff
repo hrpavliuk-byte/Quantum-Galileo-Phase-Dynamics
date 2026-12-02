@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+title: "Gravitational Phase Evolution and Mesoscopic Decoherence Thresholds: Testing Unified Phase Dynamics against Atom Interferometry and Quantum Equivalence Principle Experiments"
+message: "If you use this study, analytical derivations, or numerical simulation scripts, please cite it using the permanent Zenodo Concept DOI below."
+type: software
+authors:
+  - family-names: "Pavliuk"
+    given-names: "Hryhorii"
+    orcid: "https://orcid.org/0009-0000-0899-3463"
+    affiliation: "Independent Researcher"
+version: "4.2.0-B4"
+date-released: "2026-11-29"
+license: "CC-BY-4.0"
+doi: "10.5281/zenodo.24408030"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24408030"
+    description: "Permanent Zenodo Concept DOI (always resolves to the latest version)"
+repository-code: "https://github.com/hrpavliuk-byte/Quantum-Galileo-Phase-Dynamics"
+url: "https://doi.org/10.5281/zenodo.24408030"
+keywords:
+  - "Unified Phase Dynamics"
+  - "Quantum Equivalence Principle"
+  - "Atom Interferometry"
+  - "Gravitational Decoherence"
+  - "Feynman Path Contours"
+  - "Cryogenic Cavity Optomechanics"
+  - "Experimentum Crucis 1"
+preferred-citation:
+  type: article
+  title: "Gravitational Phase Evolution and Mesoscopic Decoherence Thresholds: Testing Unified Phase Dynamics against Atom Interferometry and Quantum Equivalence Principle Experiments"
+  authors:
+    - family-names: "Pavliuk"
+      given-names: "Hryhorii"
+      orcid: "https://orcid.org/0009-0000-0899-3463"
+      affiliation: "Independent Researcher"
+  year: 2026
+  license: "CC-BY-4.0"
+  doi: "10.5281/zenodo.24408030"
+  url: "https://doi.org/10.5281/zenodo.24408030"
+  publisher:
+    name: "Zenodo"
+references:
+  - type: book
+    title: "Unified Phase Dynamics of Feynman Path Contours: Foundations of Emergent Gravitation, Relativistic Quantum Clocks, Constructive Yang-Mills Spectral Analysis, Covariant Dark Sector, and Precision Observational Benchmarks (Second Edition)"
+    authors:
+      - family-names: "Pavliuk"
+        given-names: "Hryhorii"
+    doi: "10.5281/zenodo.24747001"
+  - type: article
+    title: "Experimentum Crucis 1: Cryogenic Cavity Optomechanics of a Levitated Silicon Nanosphere for Testing Gravitational Phase Decoherence"
+    authors:
+      - family-names: "Pavliuk"
+        given-names: "Hryhorii"
+    doi: "10.5281/zenodo.24339964"

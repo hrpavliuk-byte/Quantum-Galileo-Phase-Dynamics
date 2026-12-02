@@ -1,14 +1,14 @@
 # Gravitational Phase Evolution and Mesoscopic Decoherence Thresholds: Testing Unified Phase Dynamics against Atom Interferometry and Quantum Equivalence Principle Experiments
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24408031.svg)](https://doi.org/10.5281/zenodo.24408031)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24408030.svg)](https://doi.org/10.5281/zenodo.24408030)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Language: Python 3](https://img.shields.io/badge/Language-Python_3.10+-blue.svg)](https://www.python.org/)
 
-**Author:** H. Pavliuk  
+**Author:** H. Pavliuk (Hryhorii Pavliuk, ORCID: [0009-0000-0899-3463](https://orcid.org/0009-0000-0899-3463))  
 *Independent Researcher*  
 *Correspondence:* hrpavliuk@gmail.com  
-*Official Dedicated Article DOI:* [10.5281/zenodo.24408031](https://doi.org/10.5281/zenodo.24408031)  
-*Permanent Core Monograph Reference:* [DOI: 10.5281/zenodo.24226130](https://doi.org/10.5281/zenodo.24226130)  
+*Official Permanent Concept DOI:* [10.5281/zenodo.24408030](https://doi.org/10.5281/zenodo.24408030)  
+*Living Monograph Reference (Second Edition Concept DOI):* [10.5281/zenodo.24747001](https://doi.org/10.5281/zenodo.24747001)  
 *Primary Theory Repository:* [Unified-Phase-Dynamics-Feynman-Path-Contours](https://github.com/hrpavliuk-byte/Unified-Phase-Dynamics-Feynman-Path-Contours)  
 
 ---
@@ -65,9 +65,8 @@ corresponding to a levitated silicon nanosphere with radius $R \approx 75\ \math
 ├── Quantum_Galileo_Phase_Dynamics.tex     # Full LaTeX manuscript (Article / RevTeX standard)
 ├── Quantum_Galileo_Phase_Dynamics.pdf     # Publication-grade compiled PDF (A4, KaTeX)
 ├── Quantum_Galileo_Phase_Dynamics.html    # Standalone interactive HTML with KaTeX rendering
-├── Quantum_Galileo_Phase_Dynamics_RU.md   # Russian translation for researcher reading
-├── Quantum_Galileo_Phase_Dynamics_RU.pdf  # Compiled Russian PDF for comfortable reading
-├── Quantum_Galileo_Phase_Dynamics_RU.html # Interactive Russian HTML
+├── CITATION.cff                           # Machine-readable citation metadata (CFF 1.2.0)
+├── .zenodo.json                           # Zenodo Concept DOI & archival metadata
 ├── simulate_quantum_galileo.py            # Numerical simulation and 300 DPI plotting script
 ├── convert_to_html_pdf.py                 # Markdown to HTML and headless Edge PDF builder
 ├── zenodo_metadata_quantum_galileo.json   # Formal Zenodo deposit metadata
@@ -102,8 +101,8 @@ python simulate_quantum_galileo.py
   title     = {Gravitational Phase Evolution and Mesoscopic Decoherence Thresholds: Testing Unified Phase Dynamics against Atom Interferometry and Quantum Equivalence Principle Experiments},
   journal   = {Zenodo Preprint Archive},
   year      = {2026},
-  doi       = {10.5281/zenodo.24408031},
-  url       = {https://zenodo.org/records/24408031}
+  doi       = {10.5281/zenodo.24408030},
+  url       = {https://doi.org/10.5281/zenodo.24408030}
 }
 ```
 
