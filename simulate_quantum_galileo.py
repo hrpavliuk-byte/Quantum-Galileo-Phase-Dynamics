@@ -150,6 +150,6 @@ ax4.set_xlim(1e7, 1e14)
 
 plt.tight_layout()
 
-output_path = r"C:\Users\я\Desktop\Quantum_Galileo_Phase_Dynamics\quantum_galileo_phase_dynamics.png"
+output_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "quantum_galileo_phase_dynamics.png")
 plt.savefig(output_path, dpi=300)
 print(f"Figure successfully saved to: {output_path}")

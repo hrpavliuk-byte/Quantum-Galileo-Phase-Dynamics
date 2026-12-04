@@ -69,7 +69,6 @@ corresponding to a levitated silicon nanosphere with radius $R \approx 75\ \math
 ├── .zenodo.json                           # Zenodo Concept DOI & archival metadata
 ├── simulate_quantum_galileo.py            # Numerical simulation and 300 DPI plotting script
 ├── convert_to_html_pdf.py                 # Markdown to HTML and headless Edge PDF builder
-├── zenodo_metadata_quantum_galileo.json   # Formal Zenodo deposit metadata
 └── quantum_galileo_phase_dynamics.png     # High-resolution (300 DPI) 4-panel publication figure
 ```
 
