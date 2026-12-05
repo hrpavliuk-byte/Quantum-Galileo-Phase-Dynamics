@@ -16,7 +16,8 @@
 ## Overview
 
 This repository contains the analytical derivations, reproducible simulation codes, high-resolution figures, and publication-ready manuscripts confronting the **Unified Phase Dynamics of Feynman Path Contours (UPD)** against the landmark laboratory experiment published in *Science Advances* (September 2024):
-> Y. Margalit, O. Dobkowski, Z. Zhou, O. Amit, C. Henkel, D. Home, R. Folman, W. P. Schleich, S. Bose, C. Marletto, V. Vedral, and R. Penrose, *"Quantum Galileo: Testing the equivalence principle with a single atom on an atom chip"*, *Science Advances*, **10**, eadp7726 (2024). [DOI: 10.1126/sciadv.adp7726](https://doi.org/10.1126/sciadv.adp7726).
+> O. Dobkowski, B. Trok, P. Skakunenko, Y. Japha, D. Groswasser, M. Efremov, C. Marletto, I. Fuentes Guridi, R. Penrose, V. Vedral, W. P. Schleich, and R. Folman, *"Observation of the quantum phase of free fall and the consistency with the equivalence principle"*, *Science Advances*, **12**, eaec8045 (2026). [DOI: 10.1126/sciadv.aec8045](https://doi.org/10.1126/sciadv.aec8045).  
+> Y. Margalit, O. Dobkowski, Z. Zhou, O. Amit, Y. Japha, S. Moukouri, D. Rohrlich, A. Mazumdar, S. Bose, C. Henkel, and R. Folman, *"Realization of a complete Stern-Gerlach interferometer: Toward a test of quantum gravity"*, *Science Advances*, **7**, eabg2879 (2021). [DOI: 10.1126/sciadv.abg2879](https://doi.org/10.1126/sciadv.abg2879).
 
 ---
 
