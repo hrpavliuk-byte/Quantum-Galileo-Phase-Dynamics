@@ -231,7 +231,8 @@ The landmark *Science Advances* "Quantum Galileo" experiment provides an exquisi
 
 ## References
 
-1. Y. Margalit, O. Dobkowski, Z. Zhou, O. Amit, C. Henkel, D. Home, R. Folman, W. P. Schleich, S. Bose, C. Marletto, V. Vedral, and R. Penrose, *"Quantum Galileo: Testing the equivalence principle with a single atom on an atom chip"*, *Science Advances*, **10**, eadp7726 (2024).
+1. O. Dobkowski, B. Trok, P. Skakunenko, Y. Japha, D. Groswasser, M. Efremov, C. Marletto, I. Fuentes Guridi, R. Penrose, V. Vedral, W. P. Schleich, and R. Folman, *"Observation of the quantum phase of free fall and the consistency with the equivalence principle"*, *Science Advances*, **12**, eaec8045 (2026). DOI: 10.1126/sciadv.aec8045.
+1a. Y. Margalit, O. Dobkowski, Z. Zhou, O. Amit, Y. Japha, S. Moukouri, D. Rohrlich, A. Mazumdar, S. Bose, C. Henkel, and R. Folman, *"Realization of a complete Stern-Gerlach interferometer: Toward a test of quantum gravity"*, *Science Advances*, **7**, eabg2879 (2021). DOI: 10.1126/sciadv.abg2879.
 2. H. Pavliuk, *"Unified Phase Dynamics of Feynman Path Contours: Deductive Derivation of Fundamental Physical Laws and Resolution of the Dark Matter Problem"*, Monograph, Zenodo (2024), DOI: [10.5281/zenodo.24747001](https://doi.org/10.5281/zenodo.24747001).
 3. R. Colella, A. W. Overhauser, and S. A. Werner, *"Observation of gravitationally induced quantum interference"*, *Phys. Rev. Lett.*, **34**, 1472 (1975).
 4. M. Kasevich and S. Chu, *"Atomic interferometry using stimulated Raman transitions"*, *Phys. Rev. Lett.*, **67**, 181 (1991).
